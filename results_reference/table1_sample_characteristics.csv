@@ -1,0 +1,26 @@
+"variable","level","n_unwtd","wtd_pct","stunt_pct","stunt_lo","stunt_hi"
+"Overall","All children 6-23 mo",2950,100,35.6,33.4,38
+"Child age","6-11 mo",1020,33.8,26.5,23.1,30.3
+"Child age","12-17 mo",1085,37.3,35.3,32,38.8
+"Child age","18-23 mo",845,28.9,46.8,42.7,50.9
+"Child sex","Male",1493,51.2,40.7,37.6,43.8
+"Child sex","Female",1457,48.8,30.4,27.5,33.4
+"Household wealth quintile","Q1 (poorest)",669,22.5,49.5,44.8,54.3
+"Household wealth quintile","Q2",536,19.8,46.9,41.4,52.4
+"Household wealth quintile","Q3",532,18,34.8,30.3,39.6
+"Household wealth quintile","Q4",667,21.6,30.4,26.3,34.8
+"Household wealth quintile","Q5 (richest)",546,18.2,13.3,10.2,17.1
+"Maternal education","None",1068,39.2,49.4,45.4,53.3
+"Maternal education","Primary",358,13.2,35.8,29.2,43
+"Maternal education","Secondary or higher",1524,47.6,24.3,21.8,26.9
+"Residence","Rural",1702,58.2,41.5,38.4,44.7
+"Residence","Urban",1248,41.8,27.5,24.3,30.8
+"Region (geopolitical zone)","North Central",495,15.4,36.6,30.9,42.7
+"Region (geopolitical zone)","North East",522,17.6,50.8,45.8,55.8
+"Region (geopolitical zone)","North West",743,33.3,41.9,37.2,46.8
+"Region (geopolitical zone)","South East",503,11.5,20.7,16.7,25.4
+"Region (geopolitical zone)","South South",374,10.5,20.6,17,24.8
+"Region (geopolitical zone)","South West",313,11.7,21.9,16.9,27.9
+"Maternal height","< 145 cm",21,0.8,52.3,24.4,78.9
+"Maternal height","145-154.9 cm",782,26.8,47,42.7,51.5
+"Maternal height",">= 155 cm",2147,72.4,31.2,28.8,33.8

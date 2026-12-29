@@ -1,0 +1,11 @@
+# DHS microdata and anything derived from it at the record level may NOT be redistributed.
+*.SAS7BDAT
+*.sas7bdat
+*.dat
+*.rds
+run_zero/
+run_missing/
+crossround_2018/
+m3_decomp_boot/
+# Mplus save files contain microdata
+*save*.dat

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article and this repository."
+title: "Analysis code: Dietary patterns and stunting among Nigerian children 6-23 months, 2024 NDHS"
+authors:
+  - family-names: Dunyoh
+    given-names: Esi
+    affiliation: "Milken Institute School of Public Health, George Washington University"
+  - family-names: Abdou
+    given-names: Samar
+    affiliation: "(to be confirmed)"
+  - family-names: Sandberg
+    given-names: John
+    affiliation: "Department of Global Health, Milken Institute School of Public Health, George Washington University"
+version: "1.0.0"
+date-released: "2026-10-17"
+license: MIT
+repository-code: "https://github.com/jsandber-gwu/ndhs2024-dietary-patterns-stunting"
